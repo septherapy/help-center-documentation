@@ -283,8 +283,7 @@
           }
         ]
       }
-    ],
-    "pages": []
+    ]
   },
   "seo": {
     "robots:index": false,
@@ -321,6 +320,10 @@
     {
       "source": "/firewall",
       "destination": "/districts/firewall-settings"
+    },
+    {
+      "source": "/providers/troubleshooting",
+      "destination": "/troubleshooting"
     }
   ],
   "integrations": {
